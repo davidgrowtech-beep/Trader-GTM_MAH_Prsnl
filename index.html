@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Learn with Trader Gautam Jha</title>
+<meta name="description" content="Join Trader Gautam Jha's free Telegram channel for market education.">
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1863224091477666');fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1863224091477666&ev=PageView&noscript=1" alt=""></noscript>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:radial-gradient(circle at 20% 0,rgba(212,175,55,.14),transparent 45%),#0b0d12;color:#f2f2f2;font-family:'Segoe UI',Roboto,sans-serif;min-height:100vh}
+.wrap{max-width:520px;margin:0 auto;padding:20px 18px 36px;text-align:center}
+.logo{width:128px;height:128px;border-radius:50%;object-fit:cover;border:4px solid #d4af37;background:#222}
+h1{font-size:26px;margin:14px 0 8px;color:#f4e5b2}
+.sub{font-size:15px;color:#a9adb8;line-height:1.5}
+.cta{display:block;width:100%;border:0;cursor:pointer;font-family:inherit;text-align:center;margin:22px 0 10px;padding:19px;border-radius:18px;color:#fff;text-decoration:none;font-size:19px;font-weight:900;text-shadow:0 1px 3px #0007;background:linear-gradient(110deg,#00c6ff,#0072ff,#7b2ff7,#ff2d95,#ff9a00,#25D366,#00c6ff);background-size:300% 100%;animation:flow 5s linear infinite}
+@keyframes flow{to{background-position:300% 0}}
+@media(prefers-reduced-motion:reduce){.cta{animation:none}}
+.note{font-size:12.5px;color:#ffe9a8;line-height:1.5}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px;text-align:left}
+.card{background:#161a22;border-radius:14px;padding:15px;font-size:12px;color:#a9adb8;line-height:1.45}
+.card b{display:block;color:#fff;font-size:13.5px;margin-bottom:4px}
+#box{display:none;position:fixed;inset:0;background:#000c;padding:20px;z-index:9;align-items:center;justify-content:center}
+#box div{background:#161a22;border:1px solid #d4af37;border-radius:18px;padding:22px;max-width:380px;width:100%;line-height:1.6}
+#close{background:none;border:0;color:#a9adb8;padding:8px;font-size:13px}
+footer{margin-top:28px;font-size:11px;color:#7a808e;line-height:1.6}
+footer a{color:#d4af37}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <img class="logo" src="logo.jpeg" alt="Trader Gautam Jha">
+  <h1>Learn with Trader Gautam Jha</h1>
+  <p class="sub">Free market analysis, trade setups and strategy lessons on Telegram.</p>
+  <button type="button" class="cta open">✈️ Join Free on Telegram ➜</button>
+  <p class="note">Telegram khulne ke baad <b>“Request to Join”</b> zaroor dabayein.<br>After Telegram opens, tap <b>“Request to Join”</b>.</p>
+  <div class="grid">
+    <div class="card"><b>📊 Market Analysis</b>Setups explained on trading days.</div>
+    <div class="card"><b>🎯 Risk First</b>Entry, target and stop-loss logic.</div>
+    <div class="card"><b>📚 Learn the “Why”</b>Understand the reasoning, not just tips.</div>
+    <div class="card"><b>🔒 Free to Join</b>No signup form and no joining fee.</div>
+  </div>
+  <button type="button" class="cta open">Join Trader Gautam Jha Now ➜</button>
+  <footer>For educational purposes only. Not SEBI-registered investment advice. Trading involves risk of loss.<br>Ad by: <a href="https://t.me/srsagency" target="_blank" rel="noopener">SRS Marketing Agency</a></footer>
+</div>
+<div id="box" role="dialog" aria-modal="true"><div>
+  <b>Last step / आखिरी स्टेप</b>
+  <p class="note">Telegram खुलने पर <b>“Request to Join”</b> दबाएँ, तभी आप जुड़ेंगे।<br>Tap <b>“Request to Join”</b> in Telegram to join.</p>
+  <a class="cta" id="go" href="https://t.me/+QXAMSByK-UUzZmRl">Open Telegram ➜</a>
+  <button type="button" id="close">Cancel</button>
+</div></div>
+<script>
+(function(){
+  var KEY = "lead_1863224091477666", COOLDOWN = 7*24*60*60*1000;
+  var btns = document.querySelectorAll("#go");
+  var pressedAt = 0, visibleMs = 0, last = Date.now(), lastClick = 0;
+
+  setInterval(function(){
+    var n = Date.now();
+    if (document.visibilityState === "visible") visibleMs += Math.min(n - last, 500);
+    last = n;
+  }, 250);
+
+  var automated = navigator.webdriver || /Headless|PhantomJS|Selenium|puppeteer|playwright|bot\b|crawler|spider/i.test(navigator.userAgent);
+
+  var box = document.getElementById("box");
+  document.querySelectorAll(".open").forEach(function(o){
+    o.addEventListener("click", function(e){ if (e.isTrusted) { box.style.display = "flex"; fbq("trackCustom", "ButtonTap"); } });
+  });
+  document.getElementById("close").addEventListener("click", function(){ box.style.display = "none"; });
+
+  btns.forEach(function(b){
+    b.addEventListener("pointerdown", function(e){ if (e.isTrusted) pressedAt = Date.now(); });
+    b.addEventListener("touchstart", function(e){ if (e.isTrusted) pressedAt = Date.now(); }, {passive:true});
+    b.addEventListener("keydown", function(e){ if (e.isTrusted && e.key === "Enter") pressedAt = Date.now(); });
+    b.addEventListener("click", function(e){
+      if (!e.isTrusted) { e.preventDefault(); return; }
+      var now = Date.now(), reason = "";
+      var sent = 0; try { sent = +localStorage.getItem(KEY) || 0; } catch(x){}
+      if (automated) reason = "automated";
+      else if (now - sent < COOLDOWN || (lastClick && now - lastClick < 3000)) reason = "duplicate";
+      else if (now - pressedAt > 5000) reason = "no_real_press";
+      else if (visibleMs < 1500) reason = "low_dwell";
+      lastClick = now;
+      if (reason) { fbq("trackCustom", "FilteredClick", {reason: reason}); return; }
+      fbq("trackCustom", "JoinClick");
+        fbq("track", "Lead", {content_name: "Learn with Trader Gautam Jha"});
+        try { localStorage.setItem(KEY, String(now)); } catch(x){}
+    });
+  });
+})();
+</script>
+</body>
+</html>
